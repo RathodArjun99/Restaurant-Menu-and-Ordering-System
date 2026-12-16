@@ -1,36 +1,40 @@
 # Restaurant-Menu-and-Ordering-System
-#Define the menu of restaurant 
-menu = {
-    'pizza':40,
-    'pasta':50,
-    'Burger':60,
-    'coffee':80,
+# Restaurant Menu and Ordering System
 
-}
-#GREET
-print("Welcome to Arjuns restaurant")
-print("pizza: Rs40\npasta: Rs50\nBurger: Rs60\ncoffee:Rs80")
+## Project Description
+The Restaurant Menu and Ordering System is a simple Python-based console application that allows customers to view a restaurant menu, select food items, and calculate their total bill. Customers can place an order by entering the item name and can also choose to add another item to their order.
 
+The application uses Python dictionaries to store menu items and their prices, conditional statements to validate customer selections, and user input functions to interact with customers.
 
-order_total=0
-#80+70=150
+## Features
+- Displays the restaurant menu with item prices.
+- Allows customers to select food items.
+- Checks whether the selected item is available.
+- Allows customers to add another item to their order.
+- Calculates and displays the total bill.
+- Displays appropriate messages for unavailable items.
 
+## Technologies Used
+- **Programming Language:** Python
+- **Concepts:** Dictionary, Conditional Statements (if-else), User Input, Variables, Arithmetic Operators, and f-strings.
 
-item_1=input("Enter the name of item you want to order=")
-if item_1 in menu:
-    order_total+=menu[item_1]#0+50
-    print(f"Your item {item_1} has been added to your order")
+## How to Run
+1. Clone or download this repository.
+2. Open the project in VS Code or any Python IDE.
+3. Run the Python file:
+   ```bash
+   python restaurant.py
+   ```
+4. Select food items from the displayed menu.
+5. View your final order amount.
 
-else:
-    print(f"Ordered item {item_1} is not available yet!")
+## Learning Outcomes
+- Understanding Python dictionaries.
+- Implementing if-else conditions.
+- Working with user input.
+- Performing calculations using variables.
+- Developing basic console-based applications.
 
-another_order=input("Do you want to add another item? (Yes/No) ")
-if another_order == "Yes":
-    item_2=input("Enter the name of second item=")
-    if item_2 in menu:
-        order_total += menu[item_2]
-        print(f"Item {item_2} has been added to order")
-    else:
-        print(f"Order item {item_2} is not available!")
-
+## Project Type
+Beginner-Level Python Project
 print(f"The total amount of item to pay is {order_total}") give me the description of this project for postiong on Github
