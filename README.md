@@ -35,6 +35,3 @@ The application uses Python dictionaries to store menu items and their prices, c
 - Performing calculations using variables.
 - Developing basic console-based applications.
 
-## Project Type
-Beginner-Level Python Project
-print(f"The total amount of item to pay is {order_total}") give me the description of this project for postiong on Github
